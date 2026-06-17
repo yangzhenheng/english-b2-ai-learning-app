@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Arial, "Microsoft YaHei", sans-serif; background: #f7faf9; color: #172026; }
+header { padding: 28px 32px; background: #1f7663; color: white; }
+header h1 { margin: 0 0 8px; font-size: 30px; }
+header p { margin: 0; max-width: 760px; }
+main { max-width: 1120px; margin: 0 auto; padding: 24px; display: grid; gap: 18px; }
+section { background: white; border: 1px solid #dbe4e0; border-radius: 8px; padding: 18px; }
+h2 { margin-top: 0; font-size: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.card { border: 1px solid #dbe4e0; border-radius: 6px; padding: 12px; background: #fbfdfc; }
+button { margin-top: 10px; padding: 10px 14px; border: 0; border-radius: 6px; background: #2454a6; color: white; font-weight: 700; cursor: pointer; }
+textarea { width: 100%; min-height: 90px; border: 1px solid #b8c7c1; border-radius: 6px; padding: 10px; font: inherit; box-sizing: border-box; }
+pre { white-space: pre-wrap; background: #eef4f1; padding: 12px; border-radius: 6px; }

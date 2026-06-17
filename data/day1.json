@@ -1,0 +1,23 @@
+{
+  "day": 1,
+  "title": "Day 1: Workplace Communication",
+  "tasks": [
+    "Review 8 workplace vocabulary items",
+    "Practice 2 B2 sentence patterns",
+    "Complete one Chinese-English translation",
+    "Read one speaking template aloud 3 times"
+  ],
+  "translation_prompt": "请翻译：我想确认一下项目截止日期，并确保我们对优先级有一致理解。",
+  "sentence_patterns": [
+    {
+      "pattern": "I would like to clarify whether...",
+      "example": "I would like to clarify whether the deadline is still Friday.",
+      "prompt": "Use this pattern to ask about a project requirement."
+    },
+    {
+      "pattern": "From my perspective, the main challenge is...",
+      "example": "From my perspective, the main challenge is keeping the data accurate.",
+      "prompt": "Use this pattern to describe a work problem."
+    }
+  ]
+}

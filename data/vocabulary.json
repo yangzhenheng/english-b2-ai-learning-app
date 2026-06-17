@@ -1,0 +1,10 @@
+[
+  {"word": "clarify", "meaning": "澄清，说明", "example": "Could you clarify the expected output?"},
+  {"word": "priority", "meaning": "优先级", "example": "The login issue is our top priority."},
+  {"word": "constraint", "meaning": "限制条件", "example": "Time is the biggest constraint for this project."},
+  {"word": "deliverable", "meaning": "交付物", "example": "The report is the final deliverable."},
+  {"word": "align", "meaning": "达成一致", "example": "We need to align on the next step."},
+  {"word": "efficient", "meaning": "高效的", "example": "This script makes the process more efficient."},
+  {"word": "reliable", "meaning": "可靠的", "example": "The tool should produce reliable results."},
+  {"word": "summarize", "meaning": "总结", "example": "Please summarize the meeting notes."}
+]

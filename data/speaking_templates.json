@@ -1,0 +1,14 @@
+[
+  {
+    "scenario": "Confirming requirements",
+    "template": "I would like to confirm the requirement before I start. My understanding is that we need to..."
+  },
+  {
+    "scenario": "Explaining progress",
+    "template": "So far, I have completed..., and the next step is to..."
+  },
+  {
+    "scenario": "Asking for feedback",
+    "template": "Could you take a look at this version and let me know whether it meets your expectations?"
+  }
+]

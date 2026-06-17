@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English B2 AI Learning App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>English B2 AI Learning App</h1>
+    <p>Daily task, vocabulary, sentence practice, translation and speaking templates.</p>
+  </header>
+  <main>
+    <section id="daily"></section>
+    <section>
+      <h2>Vocabulary Training</h2>
+      <div id="vocabulary" class="grid"></div>
+    </section>
+    <section>
+      <h2>Sentence Pattern</h2>
+      <div id="sentence"></div>
+      <button id="nextSentence">Next</button>
+    </section>
+    <section>
+      <h2>Translation Practice</h2>
+      <p id="translationPrompt"></p>
+      <textarea id="translationInput" placeholder="Write your translation here"></textarea>
+      <button id="saveProgress">Save Progress</button>
+    </section>
+    <section>
+      <h2>Speaking Templates</h2>
+      <div id="speaking"></div>
+    </section>
+    <section>
+      <h2>Progress</h2>
+      <pre id="progress"></pre>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
